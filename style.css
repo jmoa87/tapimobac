@@ -131,3 +131,10 @@ footer{flex-wrap:wrap}
 }
 @media(max-width:480px){dl{grid-template-columns:1fr}.sw button{width:42px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}.hero{height:auto}}
+
+h1{position:relative;z-index:1}
+.fb{display:grid;place-items:center;width:48px;height:48px;padding:0;border-radius:50%;background:var(--ink);color:#fff;transition:background .3s}.fb:hover{background:#3a322b}.fb svg{width:23px;height:23px}
+@media(max-width:860px){
+.hero-foot{align-items:center;text-align:center}.hero-foot p{margin-inline:auto}.hero-foot .ctas{flex-direction:column;align-items:center;gap:6px}
+footer{flex-direction:column;justify-content:center;gap:24px;text-align:center;padding:52px 0 calc(40px + env(safe-area-inset-bottom))}footer .fb{margin:0;order:1}footer p{order:2}
+}
